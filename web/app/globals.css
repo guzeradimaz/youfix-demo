@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Same values as public/tokens.css (KP, bot and insta emulators). */
+  --bg: #0A0C11;
+  --surface: #11151C;
+  --raised: #181D27; /* = --surface2 */
+  --line: #232A36;
+  --ink: #EEF2F8; /* = --text */
+  --muted: #7C8596;
+  --accent: #2F6BFF;
+  --accent-ink: #FFFFFF;
+  --ok: #4CD38A;
+  --warn: #FF8A3D;
+  --btn-h: 52px;
+  --bar-h: 34px;
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 72px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: Onest, system-ui, sans-serif;
+  overflow-x: hidden;
+  padding-bottom: var(--bar-h);
+  -webkit-tap-highlight-color: transparent;
+}
+
+@layer components {
+  .wrap {
+    @apply mx-auto w-full max-w-[1120px] px-4 md:px-8;
+  }
+  .btn {
+    @apply inline-flex h-btn shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-btn px-5 text-[15px] font-semibold transition-colors disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply btn bg-accent text-accent-ink hover:bg-[#5A8BFF] active:bg-[#2457D6];
+  }
+  .btn-ghost {
+    @apply btn border border-line bg-surface text-ink hover:bg-raised;
+  }
+  .btn-sm {
+    @apply inline-flex h-10 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-[12px] px-3.5 text-sm font-semibold transition-colors;
+  }
+  .chip {
+    @apply btn-sm border border-line bg-surface text-ink hover:border-[#323A48];
+  }
+  .chip-on {
+    @apply btn-sm border border-accent bg-accent text-accent-ink;
+  }
+  .card {
+    @apply rounded-card border border-line bg-surface;
+  }
+  .eyebrow {
+    @apply font-mono text-[11px] font-medium uppercase tracking-[0.14em] text-muted;
+  }
+  .h2 {
+    @apply text-[26px] font-extrabold leading-[1.1] tracking-[-0.02em] md:text-[36px];
+  }
+  .input {
+    @apply h-btn w-full rounded-btn border border-line bg-bg px-4 text-[16px] text-ink outline-none placeholder:text-[#5F6878] focus:border-accent;
+  }
+  .demo-tag {
+    @apply inline-flex shrink-0 items-center whitespace-nowrap rounded-md border border-dashed border-[#4a4f56] px-1.5 py-0.5 font-mono text-[10px] uppercase tracking-wider text-muted;
+  }
+}

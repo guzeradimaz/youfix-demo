@@ -1,0 +1,803 @@
+{
+ "_note": "ДЕМО: все цены, модели и сроки примерные, для показа. Реальный прайс сервиса не публиковался. Меняйте здесь - сайт и бот читают этот файл.",
+ "currency": "BYN",
+ "brands": [
+  {
+   "id": "apple",
+   "name": "Apple"
+  },
+  {
+   "id": "samsung",
+   "name": "Samsung"
+  },
+  {
+   "id": "xiaomi",
+   "name": "Xiaomi / Redmi"
+  }
+ ],
+ "faults": [
+  {
+   "id": "screen",
+   "name": "Экран",
+   "hint": "разбит, полосы, не реагирует",
+   "minutes": [
+    30,
+    60
+   ]
+  },
+  {
+   "id": "battery",
+   "name": "Батарея",
+   "hint": "быстро садится, вздулась",
+   "minutes": [
+    20,
+    40
+   ]
+  },
+  {
+   "id": "port",
+   "name": "Разъём зарядки",
+   "hint": "не заряжается, отходит кабель",
+   "minutes": [
+    40,
+    90
+   ]
+  },
+  {
+   "id": "camera",
+   "name": "Камера",
+   "hint": "не фокусирует, пятна, трещина стекла",
+   "minutes": [
+    40,
+    90
+   ]
+  },
+  {
+   "id": "back",
+   "name": "Задняя крышка",
+   "hint": "трещины на стекле корпуса",
+   "minutes": [
+    90,
+    180
+   ]
+  },
+  {
+   "id": "water",
+   "name": "Попала вода",
+   "hint": "утопили, глючит после влаги",
+   "minutes": [
+    1440,
+    4320
+   ],
+   "needsDiagnostics": true
+  },
+  {
+   "id": "power",
+   "name": "Не включается",
+   "hint": "чёрный экран, не реагирует",
+   "minutes": [
+    60,
+    2880
+   ],
+   "needsDiagnostics": true
+  }
+ ],
+ "classes": {
+  "budget": {
+   "screen": [
+    90,
+    160
+   ],
+   "battery": [
+    50,
+    80
+   ],
+   "port": [
+    40,
+    70
+   ],
+   "camera": [
+    50,
+    100
+   ],
+   "back": [
+    30,
+    60
+   ],
+   "water": [
+    40,
+    150
+   ],
+   "power": [
+    40,
+    180
+   ]
+  },
+  "mid": {
+   "screen": [
+    150,
+    280
+   ],
+   "battery": [
+    60,
+    110
+   ],
+   "port": [
+    60,
+    100
+   ],
+   "camera": [
+    80,
+    160
+   ],
+   "back": [
+    40,
+    90
+   ],
+   "water": [
+    50,
+    200
+   ],
+   "power": [
+    50,
+    250
+   ]
+  },
+  "flagship": {
+   "screen": [
+    220,
+    480
+   ],
+   "battery": [
+    90,
+    160
+   ],
+   "port": [
+    90,
+    150
+   ],
+   "camera": [
+    120,
+    260
+   ],
+   "back": [
+    120,
+    250
+   ],
+   "water": [
+    60,
+    300
+   ],
+   "power": [
+    60,
+    350
+   ]
+  },
+  "premium": {
+   "screen": [
+    450,
+    950
+   ],
+   "battery": [
+    130,
+    220
+   ],
+   "port": [
+    120,
+    200
+   ],
+   "camera": [
+    200,
+    450
+   ],
+   "back": [
+    180,
+    380
+   ],
+   "water": [
+    80,
+    400
+   ],
+   "power": [
+    80,
+    450
+   ]
+  }
+ },
+ "models": [
+  {
+   "id": "iphone-11",
+   "brand": "apple",
+   "name": "iPhone 11",
+   "class": "mid",
+   "storages": [
+    64,
+    128
+   ],
+   "tradeIn": {
+    "64": 380,
+    "128": 420
+   },
+   "prices": {
+    "back": [
+     90,
+     160
+    ]
+   }
+  },
+  {
+   "id": "iphone-11-pro",
+   "brand": "apple",
+   "name": "iPhone 11 Pro",
+   "class": "flagship",
+   "storages": [
+    64,
+    256
+   ],
+   "tradeIn": {
+    "64": 450,
+    "256": 510
+   }
+  },
+  {
+   "id": "iphone-12",
+   "brand": "apple",
+   "name": "iPhone 12",
+   "class": "flagship",
+   "storages": [
+    64,
+    128,
+    256
+   ],
+   "tradeIn": {
+    "64": 520,
+    "128": 570,
+    "256": 620
+   }
+  },
+  {
+   "id": "iphone-12-pro",
+   "brand": "apple",
+   "name": "iPhone 12 Pro",
+   "class": "flagship",
+   "storages": [
+    128,
+    256
+   ],
+   "tradeIn": {
+    "128": 680,
+    "256": 740
+   }
+  },
+  {
+   "id": "iphone-13",
+   "brand": "apple",
+   "name": "iPhone 13",
+   "class": "flagship",
+   "storages": [
+    128,
+    256,
+    512
+   ],
+   "tradeIn": {
+    "128": 820,
+    "256": 890,
+    "512": 960
+   },
+   "prices": {
+    "screen": [
+     260,
+     450
+    ]
+   }
+  },
+  {
+   "id": "iphone-13-pro",
+   "brand": "apple",
+   "name": "iPhone 13 Pro",
+   "class": "flagship",
+   "storages": [
+    128,
+    256,
+    512
+   ],
+   "tradeIn": {
+    "128": 1050,
+    "256": 1130,
+    "512": 1210
+   },
+   "prices": {
+    "screen": [
+     380,
+     750
+    ]
+   }
+  },
+  {
+   "id": "iphone-13-pro-max",
+   "brand": "apple",
+   "name": "iPhone 13 Pro Max",
+   "class": "premium",
+   "storages": [
+    128,
+    256,
+    512
+   ],
+   "tradeIn": {
+    "128": 1200,
+    "256": 1280,
+    "512": 1360
+   }
+  },
+  {
+   "id": "iphone-14",
+   "brand": "apple",
+   "name": "iPhone 14",
+   "class": "flagship",
+   "storages": [
+    128,
+    256
+   ],
+   "tradeIn": {
+    "128": 1000,
+    "256": 1080
+   }
+  },
+  {
+   "id": "iphone-14-plus",
+   "brand": "apple",
+   "name": "iPhone 14 Plus",
+   "class": "flagship",
+   "storages": [
+    128,
+    256
+   ],
+   "tradeIn": {
+    "128": 1080,
+    "256": 1160
+   }
+  },
+  {
+   "id": "iphone-14-pro",
+   "brand": "apple",
+   "name": "iPhone 14 Pro",
+   "class": "premium",
+   "storages": [
+    128,
+    256,
+    512
+   ],
+   "tradeIn": {
+    "128": 1400,
+    "256": 1500,
+    "512": 1600
+   }
+  },
+  {
+   "id": "iphone-14-pro-max",
+   "brand": "apple",
+   "name": "iPhone 14 Pro Max",
+   "class": "premium",
+   "storages": [
+    128,
+    256,
+    512
+   ],
+   "tradeIn": {
+    "128": 1600,
+    "256": 1700,
+    "512": 1800
+   }
+  },
+  {
+   "id": "iphone-15",
+   "brand": "apple",
+   "name": "iPhone 15",
+   "class": "flagship",
+   "storages": [
+    128,
+    256
+   ],
+   "tradeIn": {
+    "128": 1350,
+    "256": 1450
+   }
+  },
+  {
+   "id": "iphone-15-pro",
+   "brand": "apple",
+   "name": "iPhone 15 Pro",
+   "class": "premium",
+   "storages": [
+    128,
+    256,
+    512
+   ],
+   "tradeIn": {
+    "128": 1800,
+    "256": 1920,
+    "512": 2040
+   }
+  },
+  {
+   "id": "iphone-15-pro-max",
+   "brand": "apple",
+   "name": "iPhone 15 Pro Max",
+   "class": "premium",
+   "storages": [
+    256,
+    512,
+    1024
+   ],
+   "tradeIn": {
+    "256": 2150,
+    "512": 2300,
+    "1024": 2450
+   }
+  },
+  {
+   "id": "iphone-16",
+   "brand": "apple",
+   "name": "iPhone 16",
+   "class": "flagship",
+   "storages": [
+    128,
+    256
+   ],
+   "tradeIn": {
+    "128": 1700,
+    "256": 1820
+   }
+  },
+  {
+   "id": "iphone-16-pro",
+   "brand": "apple",
+   "name": "iPhone 16 Pro",
+   "class": "premium",
+   "storages": [
+    128,
+    256,
+    512
+   ],
+   "tradeIn": {
+    "128": 2300,
+    "256": 2450,
+    "512": 2600
+   }
+  },
+  {
+   "id": "iphone-16-pro-max",
+   "brand": "apple",
+   "name": "iPhone 16 Pro Max",
+   "class": "premium",
+   "storages": [
+    256,
+    512,
+    1024
+   ],
+   "tradeIn": {
+    "256": 2700,
+    "512": 2880,
+    "1024": 3060
+   }
+  },
+  {
+   "id": "galaxy-a15",
+   "brand": "samsung",
+   "name": "Galaxy A15",
+   "class": "budget",
+   "storages": [
+    128,
+    256
+   ],
+   "tradeIn": {
+    "128": 180,
+    "256": 200
+   }
+  },
+  {
+   "id": "galaxy-a25",
+   "brand": "samsung",
+   "name": "Galaxy A25",
+   "class": "budget",
+   "storages": [
+    128,
+    256
+   ],
+   "tradeIn": {
+    "128": 250,
+    "256": 275
+   }
+  },
+  {
+   "id": "galaxy-a35",
+   "brand": "samsung",
+   "name": "Galaxy A35",
+   "class": "mid",
+   "storages": [
+    128,
+    256
+   ],
+   "tradeIn": {
+    "128": 380,
+    "256": 410
+   }
+  },
+  {
+   "id": "galaxy-a55",
+   "brand": "samsung",
+   "name": "Galaxy A55",
+   "class": "mid",
+   "storages": [
+    128,
+    256
+   ],
+   "tradeIn": {
+    "128": 520,
+    "256": 560
+   }
+  },
+  {
+   "id": "galaxy-s22",
+   "brand": "samsung",
+   "name": "Galaxy S22",
+   "class": "flagship",
+   "storages": [
+    128,
+    256
+   ],
+   "tradeIn": {
+    "128": 520,
+    "256": 560
+   }
+  },
+  {
+   "id": "galaxy-s23",
+   "brand": "samsung",
+   "name": "Galaxy S23",
+   "class": "flagship",
+   "storages": [
+    128,
+    256
+   ],
+   "tradeIn": {
+    "128": 750,
+    "256": 800
+   }
+  },
+  {
+   "id": "galaxy-s24",
+   "brand": "samsung",
+   "name": "Galaxy S24",
+   "class": "flagship",
+   "storages": [
+    128,
+    256,
+    512
+   ],
+   "tradeIn": {
+    "128": 1050,
+    "256": 1120,
+    "512": 1190
+   }
+  },
+  {
+   "id": "galaxy-s24-ultra",
+   "brand": "samsung",
+   "name": "Galaxy S24 Ultra",
+   "class": "premium",
+   "storages": [
+    256,
+    512
+   ],
+   "tradeIn": {
+    "256": 1650,
+    "512": 1770
+   }
+  },
+  {
+   "id": "redmi-13c",
+   "brand": "xiaomi",
+   "name": "Redmi 13C",
+   "class": "budget",
+   "storages": [
+    128,
+    256
+   ],
+   "tradeIn": {
+    "128": 120,
+    "256": 135
+   }
+  },
+  {
+   "id": "redmi-13",
+   "brand": "xiaomi",
+   "name": "Redmi 13",
+   "class": "budget",
+   "storages": [
+    128,
+    256
+   ],
+   "tradeIn": {
+    "128": 170,
+    "256": 190
+   }
+  },
+  {
+   "id": "redmi-note-12",
+   "brand": "xiaomi",
+   "name": "Redmi Note 12",
+   "class": "mid",
+   "storages": [
+    128,
+    256
+   ],
+   "tradeIn": {
+    "128": 200,
+    "256": 220
+   }
+  },
+  {
+   "id": "redmi-note-13",
+   "brand": "xiaomi",
+   "name": "Redmi Note 13",
+   "class": "mid",
+   "storages": [
+    128,
+    256
+   ],
+   "tradeIn": {
+    "128": 260,
+    "256": 285
+   }
+  },
+  {
+   "id": "redmi-note-13-pro",
+   "brand": "xiaomi",
+   "name": "Redmi Note 13 Pro",
+   "class": "mid",
+   "storages": [
+    256,
+    512
+   ],
+   "tradeIn": {
+    "256": 380,
+    "512": 410
+   }
+  },
+  {
+   "id": "xiaomi-13t",
+   "brand": "xiaomi",
+   "name": "Xiaomi 13T",
+   "class": "flagship",
+   "storages": [
+    256,
+    512
+   ],
+   "tradeIn": {
+    "256": 620,
+    "512": 670
+   }
+  },
+  {
+   "id": "xiaomi-14",
+   "brand": "xiaomi",
+   "name": "Xiaomi 14",
+   "class": "flagship",
+   "storages": [
+    256,
+    512
+   ],
+   "tradeIn": {
+    "256": 1000,
+    "512": 1070
+   }
+  }
+ ],
+ "tradeIn": {
+  "_note": "Оценка = базовая цена модели (идеальное состояние) x множители ответов, округление вниз до 10 BYN. Значения демо.",
+  "roundTo": 10,
+  "questions": [
+   {
+    "id": "screen",
+    "title": "Экран",
+    "icon": "screen",
+    "options": [
+     {
+      "id": "ok",
+      "label": "Целый, без царапин",
+      "k": 1.0
+     },
+     {
+      "id": "scratch",
+      "label": "Мелкие царапины",
+      "k": 0.92
+     },
+     {
+      "id": "broken",
+      "label": "Трещины или битые пиксели",
+      "k": 0.6
+     }
+    ]
+   },
+   {
+    "id": "body",
+    "title": "Корпус",
+    "icon": "body",
+    "options": [
+     {
+      "id": "ok",
+      "label": "Как новый",
+      "k": 1.0
+     },
+     {
+      "id": "worn",
+      "label": "Потёртости",
+      "k": 0.93
+     },
+     {
+      "id": "dent",
+      "label": "Сколы, вмятины",
+      "k": 0.8
+     }
+    ]
+   },
+   {
+    "id": "battery",
+    "title": "Ёмкость батареи",
+    "icon": "battery",
+    "options": [
+     {
+      "id": "90",
+      "label": "90% и выше",
+      "k": 1.0
+     },
+     {
+      "id": "80",
+      "label": "80-89%",
+      "k": 0.95
+     },
+     {
+      "id": "low",
+      "label": "Ниже 80%",
+      "k": 0.85
+     }
+    ]
+   },
+   {
+    "id": "biometry",
+    "title": "Face ID / отпечаток",
+    "icon": "biometry",
+    "options": [
+     {
+      "id": "ok",
+      "label": "Работает",
+      "k": 1.0
+     },
+     {
+      "id": "no",
+      "label": "Не работает",
+      "k": 0.75
+     }
+    ]
+   },
+   {
+    "id": "kit",
+    "title": "Комплект",
+    "icon": "kit",
+    "options": [
+     {
+      "id": "full",
+      "label": "Коробка и кабель",
+      "k": 1.03
+     },
+     {
+      "id": "phone",
+      "label": "Только телефон",
+      "k": 1.0
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+.env
+*.db
+*.db-wal
+*.db-shm
+__pycache__/
+.venv/
+.pytest_cache/
+.DS_Store

@@ -1,0 +1,125 @@
+{
+ "_note": "ДЕМО: б/у телефоны в наличии придуманы для показа, цены примерные.",
+ "items": [
+  {
+   "id": "u01",
+   "brand": "apple",
+   "model": "iPhone 11",
+   "storage": 128,
+   "condition": "Хорошее",
+   "battery": 84,
+   "price": 560,
+   "color": "Белый"
+  },
+  {
+   "id": "u02",
+   "brand": "apple",
+   "model": "iPhone 12",
+   "storage": 128,
+   "condition": "Отличное",
+   "battery": 88,
+   "price": 820,
+   "color": "Синий"
+  },
+  {
+   "id": "u03",
+   "brand": "apple",
+   "model": "iPhone 13",
+   "storage": 128,
+   "condition": "Отличное",
+   "battery": 90,
+   "price": 1150,
+   "color": "Тёмная ночь"
+  },
+  {
+   "id": "u04",
+   "brand": "apple",
+   "model": "iPhone 13 Pro",
+   "storage": 256,
+   "condition": "Хорошее",
+   "battery": 86,
+   "price": 1450,
+   "color": "Графит"
+  },
+  {
+   "id": "u05",
+   "brand": "apple",
+   "model": "iPhone 14",
+   "storage": 128,
+   "condition": "Отличное",
+   "battery": 91,
+   "price": 1390,
+   "color": "Фиолетовый"
+  },
+  {
+   "id": "u06",
+   "brand": "apple",
+   "model": "iPhone 14 Pro Max",
+   "storage": 256,
+   "condition": "Хорошее",
+   "battery": 87,
+   "price": 2290,
+   "color": "Золотой"
+  },
+  {
+   "id": "u07",
+   "brand": "apple",
+   "model": "iPhone 15 Pro",
+   "storage": 256,
+   "condition": "Как новый",
+   "battery": 97,
+   "price": 2690,
+   "color": "Титан"
+  },
+  {
+   "id": "u08",
+   "brand": "samsung",
+   "model": "Galaxy A35",
+   "storage": 128,
+   "condition": "Отличное",
+   "battery": 95,
+   "price": 560,
+   "color": "Голубой"
+  },
+  {
+   "id": "u09",
+   "brand": "samsung",
+   "model": "Galaxy S23",
+   "storage": 256,
+   "condition": "Хорошее",
+   "battery": 89,
+   "price": 1090,
+   "color": "Чёрный"
+  },
+  {
+   "id": "u10",
+   "brand": "samsung",
+   "model": "Galaxy S24 Ultra",
+   "storage": 256,
+   "condition": "Отличное",
+   "battery": 96,
+   "price": 2390,
+   "color": "Серый титан"
+  },
+  {
+   "id": "u11",
+   "brand": "xiaomi",
+   "model": "Redmi Note 13",
+   "storage": 128,
+   "condition": "Как новый",
+   "battery": 99,
+   "price": 380,
+   "color": "Зелёный"
+  },
+  {
+   "id": "u12",
+   "brand": "xiaomi",
+   "model": "Xiaomi 13T",
+   "storage": 256,
+   "condition": "Хорошее",
+   "battery": 92,
+   "price": 880,
+   "color": "Чёрный"
+  }
+ ]
+}

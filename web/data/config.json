@@ -1,0 +1,21 @@
+{
+ "_note": "Контакты и бренд. brand - как называть сервис на сайте и в боте (на вывеске 'Честный сервис', в картах и VK - 'Youfix').",
+ "brand": "Youfix",
+ "signName": "Честный сервис",
+ "tagline": "Ремонт и обмен смартфонов",
+ "city": "Минск",
+ "address": "ул. Ленинградская, 3",
+ "landmark": "рядом с ж/д вокзалом",
+ "hours": "до 00:00",
+ "closeTime": "00:00",
+ "phone": "+375 25 749-90-52",
+ "phoneHref": "tel:+375257499052",
+ "viber": "viber://chat?number=%2B375257499052",
+ "botUsername": "YoufixDemoBot",
+ "_botNote": "botUsername - заглушка, бот ещё не создан. После создания в @BotFather впишите сюда имя без @.",
+ "rating": 4.8,
+ "reviews": 84,
+ "reviewsSource": "Google",
+ "mapsQuery": "Youfix, Ленинградская 3, Минск",
+ "siteUrl": "https://guzerchuk.site/demo/youfix/site/"
+}

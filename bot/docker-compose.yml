@@ -1,0 +1,17 @@
+services:
+  youfix-bot:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATA_DIR: /app/data
+      DB_PATH: /app/state/youfix.db
+      HTTP_HOST: 0.0.0.0
+      HTTP_PORT: 8811
+    volumes:
+      - ../web/data:/app/data:ro   # те же JSON, что у сайта
+      - youfix-state:/app/state
+    ports:
+      - "127.0.0.1:8811:8811"     # наружу не светим, nginx проксирует /demo/youfix/api/
+volumes:
+  youfix-state:
